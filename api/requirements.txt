@@ -1,0 +1,6 @@
+fastapi
+uvicorn[standard]
+pymysql
+pydantic
+cryptography
+python-dotenv
